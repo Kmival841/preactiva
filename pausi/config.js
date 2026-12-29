@@ -2,7 +2,7 @@
 window.PAUSI = {
   url: 'https://uutbpzcxihcsbmcrgjxx.supabase.co',
   llave: 'sb_publishable_EmOxCGvSNLHbdIzMuXYfIA_CpOcEexi',
-  google: false,        // cambiar a true cuando Google esté activado en Supabase
+  googleId: '',         // Client ID de Google (es público). Vacío = sin botón de Google
   prueba: true,         // todo el camino abierto y sin cobros
   privacidad: '',       // enlace a la política de datos aprobada
   version: '2026-12'    // versión del texto de autorización
